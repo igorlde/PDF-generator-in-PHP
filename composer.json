@@ -1,0 +1,6 @@
+{
+    "require": {
+        "cocur/slugify": "v4.6.0", 
+        "dompdf/dompdf": "v3.1.0"
+    }
+}
